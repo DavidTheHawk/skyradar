@@ -1,4 +1,6 @@
 skyradar.db
 airports.csv
+config.json
 __pycache__/
 *.pyc
+.venv/

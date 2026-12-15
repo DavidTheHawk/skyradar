@@ -1,0 +1,4 @@
+skyradar.db
+airports.csv
+__pycache__/
+*.pyc
